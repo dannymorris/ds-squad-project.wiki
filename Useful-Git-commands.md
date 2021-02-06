@@ -8,7 +8,7 @@ git checkout -b my_branch_name
 # Add a local file to your local Git repo and stage it
 git add path/to/my_file.py
 
-# Commit all files that have been staged and provide a commit message
+# Commit a file that has been staged and provide a commit message
 git commit -m "adding my_file.py"
 
 # Push commits in your branch to GitHub
