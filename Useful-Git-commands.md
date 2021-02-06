@@ -1,4 +1,3 @@
-
 ```
 # Clone the project repo
 git clone https://github.com/dannymorris/ds-squad-project.git
